@@ -8,3 +8,12 @@ def log_to_file(func):
         return result
 
     return wrapper
+
+
+@log_to_file
+def addition(a, b):
+    return a + b
+
+
+addition(2, 2)
+addition(-2, 10)
